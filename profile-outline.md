@@ -31,7 +31,7 @@ Terms from VCDM 2.0, eIDAS 2.0 (EAA, QEAA, PuB-EAA) and this profile (for exampl
 
 - 4.1 Required and restricted VCDM 2.0 properties
 - 4.2 JSON-LD processing rules
-- 4.3 Other serialisations (for example CBOR-LD for compact carriers and YAML-LD for authoring), and how they relate to JSON-LD
+- 4.3 Other serialisations (for example CBOR-LD for compact carriers), and how they relate to JSON-LD
 
 ## 5. Securing mechanisms
 
@@ -44,7 +44,7 @@ Terms from VCDM 2.0, eIDAS 2.0 (EAA, QEAA, PuB-EAA) and this profile (for exampl
 
 - 6.1 Baseline algorithms
 - 6.2 Algorithm policy and downgrade protection
-- 6.3 Transition to post-quantum signatures
+- 6.3 Transition to quantum-resistant cryptosuites (VCDM 2.1)
 
 ## 7. Meaning: contexts, vocabularies and schemas
 
