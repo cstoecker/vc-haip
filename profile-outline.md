@@ -2,7 +2,7 @@
 
 A proposed table of contents for the group's Specification, for discussion only. It shows how the scope in the draft charter could be organised. It contains no requirements yet; every section is open. Once the group agrees a structure, the outline becomes a ReSpec editor's draft.
 
-**Working title:** High Assurance Profile for W3C Verifiable Credentials Data Model 2.0. Short name: **VC-HAP**.
+**Working title:** High Assurance Profile for W3C Verifiable Credentials. Short name: **VC-HAP**.
 
 ## 1. Introduction
 
@@ -37,8 +37,7 @@ Terms from VCDM 2.0, eIDAS 2.0 (EAA, QEAA, PuB-EAA) and this profile (for exampl
 
 - 5.1 Data Integrity: cryptosuites and parameters, including suites for selective disclosures as well as for quantum resistance
 - 5.2 VC-JOSE-COSE: media types and parameters, including the usage of SD-JWT
-
-- 5.4 Mandatory-to-implement choices
+- 5.3 Mandatory-to-implement choices
 
 ## 6. Algorithms and cryptographic agility
 
