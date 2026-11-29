@@ -35,9 +35,9 @@ Terms from VCDM 2.0, eIDAS 2.0 (EAA, QEAA, PuB-EAA) and this profile (for exampl
 
 ## 5. Securing mechanisms
 
-- 5.1 Data Integrity: cryptosuites and parameters
-- 5.2 VC-JOSE-COSE: media types and parameters
-- 5.3 Selective disclosure
+- 5.1 Data Integrity: cryptosuites and parameters, including suites for selective disclosures as well as for quantum resistance
+- 5.2 VC-JOSE-COSE: media types and parameters, including the usage of SD-JWT
+
 - 5.4 Mandatory-to-implement choices
 
 ## 6. Algorithms and cryptographic agility
