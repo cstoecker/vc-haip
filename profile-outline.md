@@ -7,7 +7,7 @@ A proposed table of contents for the group's Specification, for discussion only.
 ## 1. Introduction
 
 - 1.1 Purpose: a small, testable set of choices for high-assurance use of VCDM 2.0
-- 1.2 Relationship to VCDM 2.0, Data Integrity, VC-JOSE-COSE and Bitstring Status List
+- 1.2 Relationship to the W3C VC Recommendation suite, such as  VCDM 2.0, Data Integrity and cryptosuites, VC-JOSE-COSE, or Bitstring Status List
 - 1.3 Relationship to other profiles (for example OpenID4VC HAIP and the ETSI TS 119 472 series)
 - 1.4 The EU as reference case; a jurisdiction-neutral core and jurisdiction modules
 
