@@ -29,7 +29,7 @@ Terms from VCDM 2.0, eIDAS 2.0 (EAA, QEAA, PuB-EAA) and this profile (for exampl
 
 ## 4. Data model and serialisation
 
-- 4.1 Required and restricted VCDM 2.0 properties
+- 4.1 Required and restricted VCDM 2.0 properties (and later VCDM 2.1 properties)
 - 4.2 JSON-LD processing rules
 - 4.3 Other serialisations (for example CBOR-LD for compact carriers), and how they relate to JSON-LD
 
