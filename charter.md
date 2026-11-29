@@ -10,7 +10,7 @@ This charter is a proposal for discussion. Please send feedback as GitHub issues
 
 Verifiable credentials are moving into uses where a wrong decision is expensive or hard to undo: qualified attestations of attributes, business registers, product passports, supply chains, and automated decisions by software agents, industrial AI and robots. These uses need fewer options and stronger guarantees than a general data model provides.
 
-The group develops a **high-assurance profile of the W3C Verifiable Credentials specifications**: the [Verifiable Credentials Data Model](https://www.w3.org/TR/vc-data-model/) (VCDM 2.1 once it is a Recommendation, staying compatible with 2.0 deployments in the meantime) together with related specifications, such as [Verifiable Credential Data Integrity](https://www.w3.org/TR/vc-data-integrity/) and its cryptosuites, [Securing Verifiable Credentials using JOSE and COSE](https://www.w3.org/TR/vc-jose-cose/), [Bitstring Status List]([url](https://www.w3.org/TR/vc-bitstring-status-list/)), [Controlled Identifiers](https://www.w3.org/TR/cid-1.0/) and [Recognized Entities](https://www.w3.org/TR/vc-recognized-entities/). The Profile is a cross-section of this suite: a small, testable set of choices and requirements that issuers, wallets, verifiers and the publishers of credential vocabularies can implement. The aim is a verifiable evidence layer that people and machines can rely on. It is anchored in the eIDAS trust framework and works with comparable frameworks elsewhere.
+The group develops a **high-assurance profile of the W3C Verifiable Credentials specifications**: the [Verifiable Credentials Data Model](https://www.w3.org/TR/vc-data-model/) (VCDM 2.1 once it is a Recommendation, staying compatible with 2.0 deployments in the meantime) together with related specifications, such as [Verifiable Credential Data Integrity](https://www.w3.org/TR/vc-data-integrity/) and its cryptosuites, [Securing Verifiable Credentials using JOSE and COSE](https://www.w3.org/TR/vc-jose-cose/), [Bitstring Status List](https://www.w3.org/TR/vc-bitstring-status-list/), [Controlled Identifiers](https://www.w3.org/TR/cid-1.0/) and [Recognized Entities](https://www.w3.org/TR/vc-recognized-entities/). The Profile is a cross-section of this suite: a small, testable set of choices and requirements that issuers, wallets, verifiers and the publishers of credential vocabularies can implement. The aim is a verifiable evidence layer that people and machines can rely on. It is anchored in the eIDAS trust framework and works with comparable frameworks elsewhere.
 
 ### Objectives
 
@@ -64,10 +64,10 @@ We expect comparable trust models to emerge in other jurisdictions soon. The gro
   - credential status;
   - rules for the integrity, versioning and loading of contexts, vocabularies and schemas;
   - checks a verifier performs before JSON-LD processing, building on Credential Validators (https://www.w3.org/TR/vc-recognized-entities-1.0/#credential-validators);
-  - serialisation rules (JSON-LD, and where needed CBOR-LD and YAML-LD);
+  - serialisation rules (JSON-LD, and where needed CBOR-LD);
   - records of verification decisions.
 - An EU module for qualified and public-body attestations of attributes, and room for modules for other jurisdictions.
-- - Bindings of the profile to existing protocols, for example OpenID for Verifiable Credential Issuance and Presentations, the Digital Credentials API, the W3C VC API, DIDComm/PE, and data space protocols such as the Eclipse Dataspace Protocol (DSP) and the Eclipse Decentralized Claims Protocol (DCP) as well as other potentially relevant protocols (e.g. emerging Agent-to-Agent protocols).
+- Bindings of the profile to existing protocols, for example OpenID for Verifiable Credential Issuance and Presentations, the Digital Credentials API, the W3C VC API, DIDComm/PE, and data space protocols such as the Eclipse Dataspace Protocol (DSP) and the Eclipse Decentralized Claims Protocol (DCP) as well as other potentially relevant protocols (e.g. emerging Agent-to-Agent protocols).
 - Conformance classes for issuers, holders/wallets, verifiers, vocabulary publishers and registry operators.
 - Use cases and requirements; a conformance test suite.
 
